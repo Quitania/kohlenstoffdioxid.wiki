@@ -30,8 +30,8 @@
 * automated calibration process
   * for initial baseline: 7 days, in which the sensor needs to be exposed to fresh air for at least 1 hour
   * For normal operation: fresh air for one hour every day
-* extra temperature sensor can be used for temperature compensation
-* extra altitude compensation can be used
+* included temperature sensor can be used for temperature compensation
+* extra altitude sensor can be used for altitude compensation
 * 19mA
 * 15yr lifespan
 * I2C interface
