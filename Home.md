@@ -13,7 +13,7 @@ Welcome to the kohlenstoffdioxid wiki!
   * if WiFi available: pushes value to remote Influx database
 
 # Interfaces
-I2C_1: CO₂ sensor
-I2C_2: temperature & humidity sensor
-UART: display
+* I2C_1: CO₂ sensor
+* I2C_2: temperature & humidity sensor
+* UART: display
 D2: vibration motor
