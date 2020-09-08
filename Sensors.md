@@ -1,6 +1,6 @@
 # BME680
 * metal oxide, detects VOCs by adsorption (and subsequent oxidation/reduction)
-* Outputs Indoor Air Quality scale
+* Outputs temperature, humidity, pressure and indoor-air-quality
 * automated calibration process
   * 5 min in LP mode
   * 20 min in ULP mode
