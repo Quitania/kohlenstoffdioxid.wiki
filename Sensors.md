@@ -13,7 +13,7 @@
 
 # SGP30
 * metal oxide, measuring H2 and Ethanol
-* Outputs CO₂eq 
+* Outputs TVOC and CO₂eq 
 * dynamic baseline compensation algorithm
 * calibration
   * initial baseline: 12 hrs
