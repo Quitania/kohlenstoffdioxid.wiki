@@ -14,6 +14,10 @@ Welcome to the kohlenstoffdioxid wiki!
 
 # Interfaces
 * I2C_1: CO₂ sensor
+  Pins: SDA, SCL
 * I2C_2: temperature & humidity sensor
+  Pins: SDA, SCL
 * UART: display
-D2: vibration motor
+  Pins: TX, RX
+* D2: vibration motor
+  GPIO pins: #2 & #16
