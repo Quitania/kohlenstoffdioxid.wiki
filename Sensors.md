@@ -1,6 +1,6 @@
 # BME680
 * metal oxide, detects VOCs by adsorption (and subsequent oxidation/reduction)
-* Uses Indoor Air Quality scale
+* Outputs Indoor Air Quality scale
 * automated calibration process
   * 5 min in LP mode
   * 20 min in ULP mode
@@ -13,7 +13,7 @@
 
 # SGP30
 * metal oxide, measuring H2 and Ethanol
-* Uses CO2eq 
+* Outputs CO₂eq 
 * dynamic baseline compensation algorithm
 * calibration
   * initial baseline: 12 hrs
@@ -25,8 +25,8 @@
 * 16€
 
 # SCD30
-* infrared
-* Uses CO2
+* infrared, measures CO₂
+* Outputs CO₂, temperature and humidity
 * automated calibration process
   * for initial baseline: 7 days, in which the sensor needs to be exposed to fresh air for at least 1 hour
   * For normal operation: fresh air for one hour every day
@@ -34,5 +34,5 @@
 * extra altitude sensor can be used for altitude compensation
 * 19mA
 * 15yr lifespan
-* I2C interface
+* I2C or UART interface
 * 50€
