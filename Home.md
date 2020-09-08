@@ -6,11 +6,16 @@ Welcome to the kohlenstoffdioxid wiki!
 * Low cost
 
 # Setup
-* Sensor reads CO₂
-* Huzzah reads value and:
+* Huzzah reads sensor data values and:
   * pushes value to display
   * if value > configured threshold: activate alarm
   * if WiFi available: pushes value to remote Influx database
+
+# Values
+* all values from CO₂ sensor
+* any baseline(s)
+* Humidity
+* Temperature
 
 # Interfaces
 * I2C_1: CO₂ sensor, pins: SDA, SCL
