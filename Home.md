@@ -6,7 +6,7 @@ Welcome to the kohlenstoffdioxid wiki!
 * Low cost
 
 # Setup
-* Sensor reads CO2 
+* Sensor reads CO₂
 * Huzzah reads value and:
   * pushes value to display
   * if value > configured threshold: activate alarm
