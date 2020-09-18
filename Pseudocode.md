@@ -43,6 +43,11 @@
         }
       }
       read sensor data
+      check if sensor data is > threshold
+        yes {
+          trigger vibration alarm
+        }
+      }
       check if wifi is available?
         yes {
           send sensor data to influx db
