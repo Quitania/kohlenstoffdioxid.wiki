@@ -12,7 +12,6 @@
     }
 
     loop() {
-      read sensor data
       count running time
       check operational mode?
         normal {
@@ -43,6 +42,7 @@
           }
         }
       }
+      read sensor data
       check if wifi is available?
         yes {
           send sensor data to influx db
