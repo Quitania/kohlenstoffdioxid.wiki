@@ -48,4 +48,5 @@
           send sensor data to influx db
         }
       }
+      sleep(10)
     }
