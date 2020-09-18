@@ -1,0 +1,51 @@
+    setup() {
+      read baseline from memory
+      check date of baseline is older than 7 days?
+        no {
+          set baseline with read value
+          switch to normal operation mode
+        }
+        yes {
+          switch to finding baseline operation mode
+        }
+      }
+    }
+
+    loop() {
+      read sensor data
+      count running time
+      check operational mode?
+        normal {
+          check if running time is one hour?
+            yes {
+              read current baseline
+              save baseline to memory
+              check if wifi is available?
+                yes {
+                  send baseline to influx db
+                }
+              }
+            }
+          }
+        }
+        finding baseline {
+          check if running time is twelve hours?
+            yes {
+              read current baseline
+              save baseline to memory
+              check if wifi is available?
+                yes {
+                  send baseline to influx db
+                }
+              }
+              switch to normal operation mode
+            }
+          }
+        }
+      }
+      check if wifi is available?
+        yes {
+          send sensor data to influx db
+        }
+      }
+    }
