@@ -4,7 +4,7 @@ only send data to database
 code:
 
     setup() {
-      connect to Wifi
+      initialize wifi
       switch to finding baseline operation mode
     }
 
@@ -54,6 +54,7 @@ code:
 code:
 
     setup() {
+      initialize wifi
       read baseline from memory
       check date of baseline is older than 7 days?
         no {
