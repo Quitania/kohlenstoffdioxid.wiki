@@ -1,3 +1,54 @@
+# Prototype
+only send data to database
+
+    setup() {
+      connect to Wifi
+      switch to finding baseline operation mode
+    }
+
+    loop() {
+      count running time
+      check operational mode?
+        normal {
+          check if running time is one hour?
+            yes {
+              read current baseline
+              check if wifi is available?
+                yes {
+                  send baseline to influx db
+                }
+              }
+            }
+          }
+        }
+        finding baseline {
+          check if running time is twelve hours?
+            yes {
+              read current baseline
+              check if wifi is available?
+                yes {
+                  send baseline to influx db
+                }
+              }
+              switch to normal operation mode
+            }
+          }
+        }
+      }
+      read sensor data
+      check if wifi is available?
+        yes {
+          send sensor data to influx db
+        }
+      }
+      sleep(10)
+    }
+
+# Full program
+write to database
+write to EEPROM
+trigger alarm
+
     setup() {
       read baseline from memory
       check date of baseline is older than 7 days?
