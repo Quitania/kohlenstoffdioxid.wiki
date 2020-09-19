@@ -45,9 +45,9 @@ only send data to database
     }
 
 # Full program
-write to database
-write to EEPROM
-trigger alarm
+* write to database
+* write to EEPROM
+* trigger alarm
 
     setup() {
       read baseline from memory
