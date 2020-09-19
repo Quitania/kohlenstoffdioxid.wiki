@@ -1,6 +1,6 @@
 # Prototype
+* write data to database
 * write baseline to EEPROM
-* send data to database
 
 code:
 
@@ -59,8 +59,8 @@ code:
     }
 
 # Full program
-* write to database
-* write to EEPROM
+* write data to database
+* write baseline to EEPROM
 * check date of baseline
 * trigger alarm
 
