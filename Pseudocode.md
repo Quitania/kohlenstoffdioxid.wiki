@@ -63,6 +63,7 @@ code:
 * write baseline to EEPROM
 * check date of baseline
 * trigger alarm
+* output data to screen
 
 code:
 
