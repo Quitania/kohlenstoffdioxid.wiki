@@ -1,11 +1,21 @@
 # Prototype
-only send data to database
+* write baseline to EEPROM
+* send data to database
 
 code:
 
     setup() {
       initialize wifi
-      switch to finding baseline operation mode
+      read baseline from memory
+      check if baseline is valid?
+        yes {
+          set baseline with read value
+          switch to normal operation mode
+        }
+        no {
+          switch to finding baseline operation mode
+        }
+      }
     }
 
     loop() {
@@ -15,6 +25,7 @@ code:
           check if running time is one hour?
             yes {
               read current baseline
+              save baseline to memory
               check if wifi is available?
                 yes {
                   send baseline to influx db
@@ -27,6 +38,7 @@ code:
           check if running time is twelve hours?
             yes {
               read current baseline
+              save baseline to memory
               check if wifi is available?
                 yes {
                   send baseline to influx db
@@ -49,6 +61,7 @@ code:
 # Full program
 * write to database
 * write to EEPROM
+* check date of baseline
 * trigger alarm
 
 code:
