@@ -1,6 +1,8 @@
 # Prototype
 only send data to database
 
+code:
+
     setup() {
       connect to Wifi
       switch to finding baseline operation mode
@@ -48,6 +50,8 @@ only send data to database
 * write to database
 * write to EEPROM
 * trigger alarm
+
+code:
 
     setup() {
       read baseline from memory
