@@ -114,15 +114,20 @@ code:
         }
       }
       read sensor data
-      correct for humidity
-      check if corrected sensor data is > threshold
+      calculate absolute humidity
+      check if difference between old absolute humidity and new absolute humidity > threshold
+        yes {
+          set absolute humidity
+        }
+      }
+      check if sensor data is > threshold
         yes {
           trigger vibration alarm
         }
       }
       check if wifi is available?
         yes {
-          send sensor data and corrected sensor data to influx db
+          send sensor data to influx db
         }
       }
       sleep(10)
