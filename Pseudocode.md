@@ -62,6 +62,7 @@ code:
 * write data to database
 * write baseline to EEPROM
 * check date of baseline
+* correct for humidity
 * trigger alarm
 * output data to screen
 
@@ -113,14 +114,15 @@ code:
         }
       }
       read sensor data
-      check if sensor data is > threshold
+      correct for humidity
+      check if corrected sensor data is > threshold
         yes {
           trigger vibration alarm
         }
       }
       check if wifi is available?
         yes {
-          send sensor data to influx db
+          send sensor data and corrected sensor data to influx db
         }
       }
       sleep(10)
