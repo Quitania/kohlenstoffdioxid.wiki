@@ -1,3 +1,5 @@
+This page gives a quick overview of the different CO₂ sensors that were evaluated.
+
 # BME680
 * metal oxide, detects VOCs by adsorption (and subsequent oxidation/reduction)
 * Outputs temperature, humidity, pressure and indoor-air-quality
