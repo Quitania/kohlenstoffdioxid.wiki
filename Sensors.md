@@ -21,6 +21,7 @@ This page gives a quick overview of the different CO₂ sensors that were evalua
   * initial baseline: 12 hrs
   * For normal operation: exposing the sensor to outside air for 10min cumulative time should be sufficient
 * extra humidity sensor can be used for humidity compensation
+* requires additional EEPROM for memorizing baseline
 * 48mA
 * 10yr lifespan
 * I2C interface
