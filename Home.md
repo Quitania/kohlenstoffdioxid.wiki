@@ -6,7 +6,7 @@ Welcome to the kohlenstoffdioxid wiki!
 * Low cost
 
 # Setup
-* Huzzah reads sensor data values and:
+* Microcontroller reads sensor data values and:
   * pushes value to display
   * if value > configured threshold: activate alarm
   * if WiFi available: pushes value to remote Influx database
